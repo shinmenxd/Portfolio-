@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shinmenxd/shinmenxd/main/assets/header-dark.svg">
+  <img alt="Alok Choudhary, B.Tech student at IISER Bhopal and Research Consultant at WorldQuant BRAIN" src="https://raw.githubusercontent.com/shinmenxd/shinmenxd/main/assets/header-light.svg" width="100%">
+</picture>
+
 # Alok Choudhary
 
 **2nd-Year B.Tech (Chemical Engineering) · IISER Bhopal**  
@@ -6,6 +11,12 @@ Machine Learning · Speech AI · Quantitative Research
 [![GitHub](https://img.shields.io/badge/GitHub-shinmenxd-6f5ba6?style=flat-square&logo=github&logoColor=e8c3a5&labelColor=131117)](https://github.com/shinmenxd)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alok--choudhary-6f5ba6?style=flat-square&logo=linkedin&logoColor=e8c3a5&labelColor=131117)](https://www.linkedin.com/in/alok-choudhary-6a4296387)
 [![Mail](https://img.shields.io/badge/Mail-alok25%40iiserb.ac.in-6f5ba6?style=flat-square&logo=gmail&logoColor=e8c3a5&labelColor=131117)](mailto:alok25@iiserb.ac.in)
+
+<p>
+  <img alt="WorldQuant Power Pool Global Rank 1" src="https://img.shields.io/badge/WorldQuant%20Power%20Pool-Global%20Rank%201-e8c3a5?style=flat-square&labelColor=131117">
+  <img alt="WorldQuant IQC 2026 Top 2%" src="https://img.shields.io/badge/WorldQuant%20IQC%202026-Top%202%25%20(Rank%20194)-6f5ba6?style=flat-square&labelColor=131117">
+  <img alt="IIT Guwahati Summer Analytics Top 25%" src="https://img.shields.io/badge/IIT%20Guwahati-Top%2025%25%20Analytics-6f5ba6?style=flat-square&labelColor=131117">
+</p>
 
 ---
 
