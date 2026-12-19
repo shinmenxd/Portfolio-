@@ -13,9 +13,9 @@ Machine Learning · Speech AI · Quantitative Research
 [![Mail](https://img.shields.io/badge/Mail-alok25%40iiserb.ac.in-6f5ba6?style=flat-square&logo=gmail&logoColor=e8c3a5&labelColor=131117)](mailto:alok25@iiserb.ac.in)
 
 <p>
-  <img alt="WorldQuant Power Pool Global Rank 1" src="https://img.shields.io/badge/WorldQuant%20Power%20Pool-Global%20Rank%201-e8c3a5?style=flat-square&labelColor=131117">
-  <img alt="WorldQuant IQC 2026 Top 2%" src="https://img.shields.io/badge/WorldQuant%20IQC%202026-Top%202%25%20(Rank%20194)-6f5ba6?style=flat-square&labelColor=131117">
-  <img alt="IIT Guwahati Summer Analytics Top 25%" src="https://img.shields.io/badge/IIT%20Guwahati-Top%2025%25%20Analytics-6f5ba6?style=flat-square&labelColor=131117">
+  <img alt="Global Rank 1" src="https://img.shields.io/badge/%F0%9F%8F%86%20Global%20Rank%201-WorldQuant%20Power%20Pool%20(%24600)-f59e0b?style=for-the-badge&labelColor=131117">
+  <img alt="WorldQuant IQC 2026 Top 2%" src="https://img.shields.io/badge/%F0%9F%8C%90%20Top%202%25%20Globally-IQC%202026%20(Rank%20194%20%7C%20India%2040)-8b5cf6?style=for-the-badge&labelColor=131117">
+  <img alt="IIT Guwahati Top 25%" src="https://img.shields.io/badge/%F0%9F%8E%93%20Top%2025%25%20Merit-IIT%20Guwahati%20Analytics-10b981?style=for-the-badge&labelColor=131117">
 </p>
 
 ---
@@ -46,7 +46,7 @@ Machine Learning · Speech AI · Quantitative Research
 |---|---|---|
 | **TDAM: Real-Time AI Voice-Cloning Impersonation Detection** *(In Progress)* | `Python` `PyTorch` `NLP` `Speech AI` | Multi-engine Threat Detection &amp; Mitigation architecture combining acoustic analysis, call metadata verification, and contextual NLP risk scoring for low-latency inference on resource-constrained devices. |
 | **AlphaLab: End-to-End Automated Alpha Research Pipeline** | `Python` `WorldQuant BRAIN` `ace_lib` | Automated `ace_lib` batch simulations, expression construction, and performance ranking across multiple dataset families and universes; supported Power Pool research associated with a Global Rank 1 finish. |
-| [**wthme**](https://github.com/shinmenxd/wthme) | `TypeScript` `Next.js` `WebRTC` | Shared Pomodoro study app featuring focus rooms with live presence, real-time chat, WebRTC voice calls, learning logs, public stats/CV, and privacy-aware trackers. |
+| [**wthme**](https://github.com/shinmenxd/wthme) | `TypeScript` `Next.js` `WebRTC` | Shared Pomodoro study application featuring focus rooms with live presence, real-time chat, WebRTC voice calls, learning logs, public stats/CV, and privacy-aware activity trackers. |
 
 ---
 
