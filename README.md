@@ -1,45 +1,55 @@
 # Alok Choudhary
 
-**2nd-Year B.Tech Student · IISER Bhopal**  
-Machine Learning · Artificial Intelligence · Quantitative Research
+**2nd-Year B.Tech (Chemical Engineering) · IISER Bhopal**  
+Machine Learning · Speech AI · Quantitative Research
 
 [![GitHub](https://img.shields.io/badge/GitHub-shinmenxd-6f5ba6?style=flat-square&logo=github&logoColor=e8c3a5&labelColor=131117)](https://github.com/shinmenxd)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alok--choudhary-6f5ba6?style=flat-square&logo=linkedin&logoColor=e8c3a5&labelColor=131117)](https://www.linkedin.com/in/alok-choudhary-6a4296387)
-
----
-
-### Focus Areas
-
-- **Machine Learning & AI:** End-to-end ML modeling, feature engineering, evaluation, and building data-driven intelligent systems.
-- **Quantitative Research:** Alpha research, statistical signal discovery, and backtesting via **WorldQuant BRAIN**.
-- **Full-Stack Engineering:** Building real-time web applications with **TypeScript**, **Next.js**, **React**, and **WebRTC**.
+[![Mail](https://img.shields.io/badge/Mail-alok25%40iiserb.ac.in-6f5ba6?style=flat-square&logo=gmail&logoColor=e8c3a5&labelColor=131117)](mailto:alok25@iiserb.ac.in)
 
 ---
 
 ### Education
 
-- **Indian Institute of Science Education and Research (IISER) Bhopal**  
-  B.Tech (2nd Year) · Focus: Machine Learning, AI & Quantitative Research
+- **Indian Institute of Science Education and Research (IISER) Bhopal** *(2025 – Present)*  
+  B.Tech, Chemical Engineering — 2nd Year · Bhopal, India
+- **IIT Guwahati – Summer Analytics 2026** *(2026)*  
+  Certificate of Merit — Top 25%, 6-week Data Science and Machine Learning program
 
 ---
 
-### Experience
+### Research &amp; Experience
 
-- **WorldQuant BRAIN** — *Quantitative Alpha Research*  
-  Developing, analyzing, and iterating on statistical alpha signals and quantitative models using financial datasets.
+- **Research Consultant — WorldQuant BRAIN** *(2026 – Present · Remote)*  
+  - Research quantitative alpha signals using multi-dataset analysis, systematic signal design, and operator-based expression construction.
+  - Competing in the Global Alpha Competition (GAC), Systematic Prediction Competition (SPC), and Power Pool competitions.
+- **Undergraduate ML Mentee (Summer Training) — Dr. Haroon Rashid Lone, IISER Bhopal** *(Summer 2026 · Bhopal, India)*  
+  - Completed faculty-guided training in Python ML workflows, exploratory data analysis, model development, and evaluation.
+  - Applied supervised-learning and gradient-boosting concepts (LightGBM, XGBoost, CatBoost) while developing **AlphaLab**.
 
 ---
 
-### Selected Projects
+### Research &amp; Engineering Projects
 
-| Project | Stack | Description |
+| Project | Stack | Highlights |
 |---|---|---|
-| [**wthme**](https://github.com/shinmenxd/wthme) | `TypeScript` `Next.js` `WebRTC` | Shared Pomodoro study application featuring focus rooms with live presence, real-time chat, WebRTC voice calls, learning logs, public stats/CV, and privacy-aware activity trackers. |
+| **TDAM: Real-Time AI Voice-Cloning Impersonation Detection** *(In Progress)* | `Python` `PyTorch` `NLP` `Speech AI` | Multi-engine Threat Detection &amp; Mitigation architecture combining acoustic analysis, call metadata verification, and contextual NLP risk scoring for low-latency inference on resource-constrained devices. |
+| **AlphaLab: End-to-End Automated Alpha Research Pipeline** | `Python` `WorldQuant BRAIN` `ace_lib` | Automated `ace_lib` batch simulations, expression construction, and performance ranking across multiple dataset families and universes; supported Power Pool research associated with a Global Rank 1 finish. |
+| [**wthme**](https://github.com/shinmenxd/wthme) | `TypeScript` `Next.js` `WebRTC` | Shared Pomodoro study app featuring focus rooms with live presence, real-time chat, WebRTC voice calls, learning logs, public stats/CV, and privacy-aware trackers. |
 
 ---
 
-### Technical Stack
+### Competitions, Achievements &amp; Leadership
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **ML & Data:** PyTorch, scikit-learn, Pandas, NumPy
-- **Web & Systems:** Next.js, React, WebRTC, PostgreSQL, Git
+- **Global Rank 1 — WorldQuant BRAIN Power Pool Alphas Thematic Competition** *(Theme 1, Aug–Sep 2026)*: Secured 1st place globally on the GLB/D1 Liquid Power Pool leaderboard ($600 stipend).
+- **WorldQuant IQC 2026**: Stage 2 International Rank 194 (top 2% globally) and India Rank 40; improved from Stage 1 International Rank 10,193.
+- **Hostel Representative, IISER Bhopal** *(2025–2026)*: Represented hostel students and coordinated student concerns with the administration.
+- **Other Achievements**: SilverZone Science Olympiad Gold Medalist; Taekwondo State-Level Silver Medalist &amp; national competitor (zonal/district wins); Thang-Ta State-Level Runner-Up.
+
+---
+
+### Technical Skills
+
+- **Programming:** Python, C, SQL, TypeScript
+- **Machine Learning:** PyTorch, scikit-learn, LightGBM, XGBoost, CatBoost, Pandas, NumPy, NLP
+- **Quantitative Research:** WorldQuant BRAIN, Alpha Research, `fastexpr-regular`, `ace_lib`, Multi-dataset Signal Design
